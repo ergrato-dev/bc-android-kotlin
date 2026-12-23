@@ -124,6 +124,6 @@ Los starters compilan y los tests nuevos empiezan en rojo. Al terminar, `./gradl
 
 | Anterior | Actual | Siguiente |
 | -------- | ------ | --------- |
-| [Semana 39](../week-39-ci_cd_con_github_actions/README.md) | **Semana 40** | Semana 41 (próxima tanda) |
+| [Semana 39](../week-39-ci_cd_con_github_actions/README.md) | **Semana 40** | [Semana 41](../week-41-intro_a_kmp/README.md) |
 
 ← [Volver al inicio del bootcamp](../../README.md)

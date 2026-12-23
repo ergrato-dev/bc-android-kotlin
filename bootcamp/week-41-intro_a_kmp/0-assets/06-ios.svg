@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="#e6edf3" font-family="sans-serif" viewBox="0 0 760 220" role="img" aria-labelledby="t d"><title id="t">Hasta dónde se llega sin un Mac</title><desc id="d">En Linux o Windows, commonMain e iosMain se compilan a un klib. Enlazar el framework, ejecutar tests en el simulador y construir la app con Xcode necesitan un Mac.</desc><style>text{font:14px sans-serif;fill:#e6edf3}.b{fill:#16243d;stroke:#58a6ff;stroke-width:2}.g{fill:#0f2d1a;stroke:#3fb950;stroke-width:2}.f{fill:#2b2110;stroke:#d29922;stroke-width:2}.r{fill:#2d1215;stroke:#f85149;stroke-width:2}.s{font-size:12px;fill:#9aa4af}.h{font-weight:bold}.l{stroke:#9aa4af;stroke-width:2;fill:none}</style><rect width="100%" height="100%" fill="#0d1117" rx="10"/><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#9aa4af"/></marker></defs>
+<text x="24" y="34" class="h">Linux, Windows o Mac</text><text x="380" y="34" class="h">Solo en un Mac</text>
+<rect class="g" x="24" y="50" width="150" height="64" rx="10"/><text x="38" y="76">commonMain</text><text x="38" y="95" class="s">+ iosMain</text>
+<path class="l" d="M174 82L196 82" marker-end="url(#a)"/>
+<rect class="g" x="198" y="50" width="150" height="64" rx="10"/><text x="212" y="76">klib</text><text x="212" y="95" class="s">tipos comprobados</text>
+<path class="l" d="M348 82L378 82" marker-end="url(#a)"/>
+<rect class="f" x="380" y="50" width="170" height="64" rx="10"/><text x="394" y="76">Framework</text><text x="394" y="95" class="s">lo que usa Xcode</text>
+<path class="l" d="M550 82L572 82" marker-end="url(#a)"/>
+<rect class="f" x="574" y="50" width="162" height="64" rx="10"/><text x="588" y="76">La app</text><text x="588" y="95" class="s">SwiftUI, firma</text>
+<path class="l" d="M273 114L378 164" marker-end="url(#a)"/>
+<rect class="f" x="380" y="136" width="356" height="64" rx="10"/><text x="394" y="162">Tests en el simulador</text><text x="394" y="181" class="s">iosSimulatorArm64Test: lo que dice si funciona</text>
+</svg>

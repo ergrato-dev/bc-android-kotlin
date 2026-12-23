@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Semana 38: lo mismo, para Android 11 o menos (minSdk 26). -->
+<full-backup-content>
+    <exclude
+        domain="file"
+        path="token.bin" />
+</full-backup-content>

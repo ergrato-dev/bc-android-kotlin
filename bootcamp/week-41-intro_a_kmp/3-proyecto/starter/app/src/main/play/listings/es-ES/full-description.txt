@@ -1,0 +1,8 @@
+Bitácora guarda tus observaciones de campo en el momento: qué has visto, cómo de urgente es y dónde.
+
+• Sin cobertura: todo se guarda en el móvil y se envía cuando vuelve la conexión.
+• Con ubicación y foto, si quieres: solo se piden cuando las usas.
+• Ordena por fecha, filtra las urgentes y míralas en el mapa.
+• En español y en inglés, con modo oscuro y texto grande.
+
+Tus observaciones se envían cifradas al servidor de tu organización. La app no tiene anuncios.

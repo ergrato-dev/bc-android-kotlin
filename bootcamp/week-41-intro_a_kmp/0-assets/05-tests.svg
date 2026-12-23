@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="#e6edf3" font-family="sans-serif" viewBox="0 0 760 250" role="img" aria-labelledby="t d"><title id="t">Dónde se ejecuta commonTest</title><desc id="d">commonTest se ejecuta en jvmTest y en testAndroidHostTest, las dos en tu JVM. Para iosArm64 los tests solo se compilan. iosSimulatorArm64Test necesita un Mac.</desc><style>text{font:14px sans-serif;fill:#e6edf3}.b{fill:#16243d;stroke:#58a6ff;stroke-width:2}.g{fill:#0f2d1a;stroke:#3fb950;stroke-width:2}.f{fill:#2b2110;stroke:#d29922;stroke-width:2}.r{fill:#2d1215;stroke:#f85149;stroke-width:2}.s{font-size:12px;fill:#9aa4af}.h{font-weight:bold}.l{stroke:#9aa4af;stroke-width:2;fill:none}</style><rect width="100%" height="100%" fill="#0d1117" rx="10"/><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#9aa4af"/></marker></defs>
+<rect class="b" x="24" y="86" width="200" height="80" rx="10"/><text x="38" y="116">commonTest</text><text x="38" y="135" class="s">kotlin.test, runTest</text><text x="38" y="154" class="s">MockEngine</text>
+<path class="l" d="M224 105L288 55" marker-end="url(#a)"/>
+<path class="l" d="M224 125L288 125" marker-end="url(#a)"/>
+<path class="l" d="M224 145L288 197" marker-end="url(#a)"/>
+<rect class="g" x="290" y="24" width="446" height="58" rx="10"/><text x="304" y="50">jvmTest</text><text x="304" y="69" class="s">se ejecuta en tu JVM</text>
+<rect class="g" x="290" y="96" width="446" height="58" rx="10"/><text x="304" y="122">testAndroidHostTest</text><text x="304" y="141" class="s">se ejecuta en tu JVM, contra el código de Android</text>
+<rect class="f" x="290" y="168" width="446" height="58" rx="10"/><text x="304" y="194">iosArm64: solo se compila</text><text x="304" y="213" class="s">para ejecutarlos, iosSimulatorArm64Test en un Mac</text>
+</svg>
