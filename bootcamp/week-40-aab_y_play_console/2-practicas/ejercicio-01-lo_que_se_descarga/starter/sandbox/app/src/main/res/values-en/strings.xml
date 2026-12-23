@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Field log</string>
+    <string name="greeting">Hello from the field</string>
+    <string name="change_language">Switch to Spanish</string>
+</resources>

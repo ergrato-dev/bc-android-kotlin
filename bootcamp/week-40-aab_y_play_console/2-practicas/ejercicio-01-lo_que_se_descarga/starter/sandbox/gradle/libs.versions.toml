@@ -1,0 +1,14 @@
+[versions]
+agp = "9.4.1"
+kotlin = "2.4.21"
+activity = "1.13.0"
+graphics-path = "1.0.1"
+
+[libraries]
+activity = { module = "androidx.activity:activity", version.ref = "activity" }
+# Trae una biblioteca nativa (libandroidx.graphics.path.so) para cada ABI.
+graphics-path = { module = "androidx.graphics:graphics-path", version.ref = "graphics-path" }
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "agp" }
+kotlin-jvm = { id = "org.jetbrains.kotlin.jvm", version.ref = "kotlin" }

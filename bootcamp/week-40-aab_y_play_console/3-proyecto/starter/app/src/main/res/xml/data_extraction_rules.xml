@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Semana 38: Android 12 o más. Todo a la copia de Google y al pasar a otro móvil, menos el token: lo cifra una clave
+     del Keystore, que no se copia, y en otro móvil no se podría abrir. -->
+<data-extraction-rules>
+    <cloud-backup>
+        <exclude
+            domain="file"
+            path="token.bin" />
+    </cloud-backup>
+    <device-transfer>
+        <exclude
+            domain="file"
+            path="token.bin" />
+    </device-transfer>
+</data-extraction-rules>

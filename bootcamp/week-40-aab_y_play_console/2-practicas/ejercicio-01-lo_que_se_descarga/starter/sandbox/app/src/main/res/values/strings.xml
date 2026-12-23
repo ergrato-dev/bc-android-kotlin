@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Bitácora</string>
+    <string name="greeting">Hola desde el campo</string>
+    <string name="change_language">Cambiar a inglés</string>
+</resources>

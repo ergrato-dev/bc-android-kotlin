@@ -126,6 +126,6 @@ Los starters compilan y los tests nuevos empiezan en rojo. Al terminar, `./gradl
 
 | Anterior | Actual | Siguiente |
 | -------- | ------ | --------- |
-| [Semana 38](../week-38-seguridad/README.md) | **Semana 39** | Semana 40 (próxima tanda) |
+| [Semana 38](../week-38-seguridad/README.md) | **Semana 39** | [Semana 40](../week-40-aab_y_play_console/README.md) |
 
 ← [Volver al inicio del bootcamp](../../README.md)
