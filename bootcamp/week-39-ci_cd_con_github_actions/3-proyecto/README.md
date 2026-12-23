@@ -25,7 +25,7 @@ Hasta ahora la Bitácora solo se construía en tu máquina. Esta semana cada cam
 
 En **tu repositorio**, rama `week-39`, a partir de lo que entregaste en la semana 38. El `starter/` es la Bitácora de la semana 38 resuelta. Trae ya:
 
-- en `gradle/verification-metadata.xml`, **cinco POM que faltaban** (`kotlinx-coroutines-bom` 1.7.3, 1.8.0 y 1.10.2, `guava-parent` 33.4.0-jre y 33.7.2-jre): sin ellos, el build falla en una máquina limpia (teoría 02, apartado 4), y el runner siempre lo es;
+- en `gradle/verification-metadata.xml`, los POM y `.module` que una caché llena esconde (`kotlinx-coroutines-bom`, `guava-parent`, `junit-bom`…): sin ellos, el build falla en una máquina limpia (teoría 02, apartado 4), y el runner siempre lo es. Los starters de las semanas 15 a 38 ya los traen; tu archivo, si lo regeneraste con `~/.gradle` lleno, puede que no;
 - en `gradle/libs.versions.toml`, `snakeyaml-engine` 3.2 (`libs.snakeyaml.engine`), con lo suyo en la verificación, y en el `build.gradle.kts` raíz, como dependencia de los tests.
 
 Y un test nuevo:
@@ -39,7 +39,7 @@ Con la Bitácora de la semana 38 y estos cambios, fallan los 8 de `CiTest` (no h
 ## Pasos
 
 1. **Lee y ejecuta**: `./gradlew :test --tests 'CiTest'`. Apunta qué teoría hay detrás de cada test.
-2. **La máquina limpia** (teoría 02, apartado 4). Con **tu** `verification-metadata.xml` de la semana 38: `GRADLE_USER_HOME=$(mktemp -d) ./gradlew help`. ¿Qué falla? Con el del starter, otra vez. ¿Por qué tu build de siempre no lo veía? (Tarda: lo descarga todo.)
+2. **La máquina limpia** (teoría 02, apartado 4). Con **tu** `verification-metadata.xml` de la semana 38: `GRADLE_USER_HOME=$(mktemp -d) ./gradlew help`. ¿Falla algo? Si no, quita de una copia el componente `kotlinx-coroutines-bom` 1.8.0 y repite: con tu `~/.gradle` de siempre pasa, y con uno vacío no. ¿Por qué? (Tarda: lo descarga todo.)
 3. **El CI** (teorías 01, 02 y 03): `.github/workflows/ci.yml`. Eventos, `permissions`, `concurrency` (que cancele solo en los PR), un job `build` con `ubuntu-24.04`, `timeout-minutes: 45`, Java 21 y `setup-gradle` de solo lectura salvo en `main`. Dos pasos: `./gradlew build -x :test` y `./gradlew :test --tests CiTest`. Los informes (`**/build/reports/` y `**/build/test-results/`) como artefacto, también si falla. ¿Por qué `-x :test`? Lee la pista.
 4. **Súbelo** en la rama `week-39` y abre el PR `week-39` → `main`. ¿Qué tarda la primera ejecución? Cuando entre en `main`, ¿qué tarda la siguiente con la caché? Apúntalo.
 5. **La release** (teoría 04): `.github/workflows/release.yml`. Solo etiquetas `v*`, entorno `release`, la clave de subida de la semana 20 decodificada en `$RUNNER_TEMP`, las contraseñas por `ORG_GRADLE_PROJECT_bitacora*`, y `./gradlew assembleFieldRelease bundleFieldRelease`. Sube el APK, el AAB y `app/build/outputs/mapping/fieldRelease/mapping.txt` con `if-no-files-found: error`. Crea el entorno con la regla de etiquetas `v*` y sus tres secretos.
@@ -69,7 +69,7 @@ Los de la [rúbrica](../rubrica-evaluacion.md):
 
 - **¿Por qué `-x :test`?** Los tests del raíz (`BuildTest`, `SecurityTest`…) son el banco de pruebas del bootcamp: cada uno copia el proyecto y lanza un build de Gradle dentro (TestKit). En tu máquina tardan unos 50 minutos. 🔬 En el runner de 2 núcleos, en 19 minutos habían pasado 4, y la ejecución se canceló. Son para ti y para la corrección, no para cada PR. `CiTest` sí, porque solo lee archivos.
 - **`build -x :test` en el runner**: 🔬 18 min 6 s la primera vez, 539 tareas, con 721 MB libres de 7 GB en el peor momento. Con la caché de `main`, 2 min 4 s (284 tareas `FROM-CACHE`): la caché de build local viaja en la de `setup-gradle`.
-- `Dependency verification failed ... kotlinx-coroutines-bom-1.8.0.pom`: tu `verification-metadata.xml` es el de la semana 38. Copia el del starter.
+- `Dependency verification failed ... kotlinx-coroutines-bom-1.8.0.pom` (u otro `.pom` o `.module`): tu `verification-metadata.xml` se generó con la caché llena. Copia el del starter.
 - `Unable to resolve action`: el SHA no es de ese repositorio; sácalo otra vez con `gh api repos/<dueño>/<repo>/commits/<etiqueta> --jq .sha`.
 - La release falla con `Failed to read key upload from store "…": Tag number over 30 is not supported`: la clave llegó vacía. ¿Los secretos están en el entorno `release`, con esos nombres?
 - `Branch "week-39" is not allowed to deploy to release`: estás lanzando la release desde una rama. Solo con una etiqueta.
