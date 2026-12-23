@@ -1,0 +1,15 @@
+# El workflow de partida: funciona, pero no es el que quieres en tu repositorio. Los pasos del README lo arreglan.
+name: CI
+
+on: push
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+      - run: ./gradlew build

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Semana 38: la red de la Bitácora. -->
+<network-security-config>
+    <!-- Nada en claro, con ningún servidor (Maps incluido). -->
+    <base-config cleartextTrafficPermitted="false" />
+    <!-- El servidor de campo: su clave (server/api.pem) o la de reserva (server/backup.pem), que aún no usa ningún
+         certificado. Si cambia de clave sin pasar por la de reserva, las versiones instaladas dejan de sincronizar hasta
+         la fecha de caducidad: a partir de ella, vale cualquier certificado de confianza. -->
+    <domain-config>
+        <domain includeSubdomains="false">api.bitacora.example</domain>
+        <pin-set expiration="2027-12-01">
+            <pin digest="SHA-256">HjvVwpOMkSx7CifAd2M9T2jCptpKdzYQj1SSP3pAynk=</pin>
+            <pin digest="SHA-256">G7HF5errMDYsEUVBLTK9MKVx/Q00gIPrcjFsPBiL/qs=</pin>
+        </pin-set>
+    </domain-config>
+    <!-- Solo en la debug: los certificados que instala la persona, para mirar el tráfico con un proxy. overridePins: con
+         ellos, los pines no se comprueban (el proxy no tiene la clave del servidor). -->
+    <debug-overrides>
+        <trust-anchors>
+            <certificates
+                overridePins="true"
+                src="user" />
+        </trust-anchors>
+    </debug-overrides>
+</network-security-config>

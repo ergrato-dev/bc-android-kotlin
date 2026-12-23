@@ -1,0 +1,31 @@
+# La release de partida: firma, pero se ejecuta en cada push, deja la clave en el workspace y escribe los secretos en
+# los scripts. Los pasos del README la arreglan. Los secretos del repositorio: UPLOAD_KEYSTORE (el .jks en base64),
+# UPLOAD_STORE_PASSWORD y UPLOAD_KEY_PASSWORD.
+name: Release
+
+on: push
+
+jobs:
+  release:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
+        with:
+          distribution: temurin
+          java-version: 21
+      - uses: gradle/actions/setup-gradle@8da46b539cd8fe6ab27ca75128919a18d757604c # v6.4.1
+      - name: Decode the upload key
+        run: echo "${{ secrets.UPLOAD_KEYSTORE }}" | base64 --decode > upload.jks
+      - name: Build the release
+        run: >
+          ./gradlew assembleFieldRelease
+          -PuploadStoreFile=$PWD/upload.jks
+          -PuploadStorePassword=${{ secrets.UPLOAD_STORE_PASSWORD }}
+          -PuploadKeyAlias=upload
+          -PuploadKeyPassword=${{ secrets.UPLOAD_KEY_PASSWORD }}
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: release
+          path: app/build/outputs/apk/

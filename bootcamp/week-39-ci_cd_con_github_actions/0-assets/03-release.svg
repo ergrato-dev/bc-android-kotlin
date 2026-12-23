@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="#e6edf3" font-family="sans-serif" viewBox="0 0 760 306" role="img" aria-labelledby="t d"><title id="t">La release en CI</title><desc id="d">Un push de la etiqueta v1.0.0 dispara el workflow de release. El job pide el entorno release, cuya regla solo deja entrar etiquetas v*, y recibe sus secretos, que en el log salen como asteriscos. Un paso decodifica la clave en RUNNER_TEMP, otro pasa las contraseñas a Gradle por variables ORG_GRADLE_PROJECT. El artefacto lleva APK, AAB y mapping, y falla si falta alguno. Desde la rama try, el job no llega a empezar.</desc><style>text{font:14px sans-serif;fill:#e6edf3}.b{fill:#16243d;stroke:#58a6ff;stroke-width:2}.g{fill:#0f2d1a;stroke:#3fb950;stroke-width:2}.f{fill:#2b2110;stroke:#d29922;stroke-width:2}.r{fill:#2d1215;stroke:#f85149;stroke-width:2}.s{font-size:12px;fill:#9aa4af}.h{font-weight:bold}.l{stroke:#9aa4af;stroke-width:2;fill:none}</style><rect width="100%" height="100%" fill="#0d1117" rx="10"/><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#9aa4af"/></marker></defs>
+<text x="24" y="36" class="h">git push origin v1.0.0</text>
+<rect class="b" x="24" y="50" width="200" height="60" rx="10"/><text x="38" y="76">push de etiqueta</text><text x="38" y="96" class="s">on: push: tags: v*</text>
+<path class="l" d="M224 80L268 80" marker-end="url(#a)"/>
+<rect class="g" x="270" y="50" width="220" height="60" rx="10"/><text x="284" y="76">Entorno release</text><text x="284" y="96" class="s">regla: solo etiquetas v*</text>
+<path class="l" d="M490 80L534 80" marker-end="url(#a)"/>
+<rect class="f" x="536" y="50" width="200" height="60" rx="10"/><text x="550" y="76">Secretos del entorno</text><text x="550" y="96" class="s">UPLOAD_KEYSTORE, …: ***</text>
+<rect class="b" x="24" y="140" width="340" height="60" rx="10"/><text x="38" y="166">env: UPLOAD_KEYSTORE</text><text x="38" y="186" class="s">base64 --decode &gt; "$RUNNER_TEMP/upload.jks"</text>
+<path class="l" d="M364 170L394 170" marker-end="url(#a)"/>
+<rect class="b" x="396" y="140" width="340" height="60" rx="10"/><text x="410" y="166">env: ORG_GRADLE_PROJECT_bitacora*</text><text x="410" y="186" class="s">./gradlew … -PbitacoraStoreFile="$RUNNER_TEMP/…"</text>
+<rect class="g" x="24" y="226" width="340" height="60" rx="10"/><text x="38" y="252">Artefacto bitacora-v1.0.0</text><text x="38" y="272" class="s">APK, AAB y mapping.txt; if-no-files-found: error</text>
+<rect class="r" x="396" y="226" width="340" height="60" rx="10"/><text x="410" y="252">Desde la rama try: no llega a empezar</text><text x="410" y="272" class="s">Branch "try" is not allowed to deploy to release</text>
+</svg>
