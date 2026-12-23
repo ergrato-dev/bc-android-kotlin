@@ -1,0 +1,5 @@
+Exception in thread "main" java.lang.NumberFormatException: For input string: "4,6097"
+	at java.base/jdk.internal.math.FloatingDecimal.readJavaFormatString(FloatingDecimal.java:2054)
+	at java.base/jdk.internal.math.FloatingDecimal.parseDouble(FloatingDecimal.java:110)
+	at java.base/java.lang.Double.parseDouble(Double.java:792)
+	at dev.bitacora.backup.MainKt.main(SourceFile:1984)

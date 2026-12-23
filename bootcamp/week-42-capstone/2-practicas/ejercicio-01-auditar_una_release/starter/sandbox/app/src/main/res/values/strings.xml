@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Bitácora</string>
+    <string name="log_out">Cerrar sesión</string>
+    <string name="not_paired">Este móvil no está emparejado</string>
+    <string name="sync_token" translatable="false">btk_live_7f3c9e51d2a84b06</string>
+    <string name="take_photo">Hacer una foto</string>
+</resources>

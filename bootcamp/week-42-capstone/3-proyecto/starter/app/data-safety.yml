@@ -1,0 +1,26 @@
+# Semana 40: lo que declaras en Play Console → Contenido de la aplicación → Seguridad de los datos, con el código delante.
+# Google Play no lee este archivo: es la fuente de la que rellenas el formulario, y PlayTest comprueba que no se quede
+# atrás cuando la app pide un permiso nuevo. «Recopilado» es lo que sale del móvil, tuyo o de tus SDK.
+encrypted-in-transit: true   # network_security_config prohíbe el tráfico en claro (semana 38)
+deletion-request: true       # borrar una observación la borra también en el servidor (semana 32)
+
+collected:
+  - type: Precise location
+    permissions: [android.permission.ACCESS_FINE_LOCATION]
+    why: App functionality   # lat y lng de RemoteObservation
+    optional: true
+    shared: false
+  - type: Approximate location
+    permissions: [android.permission.ACCESS_COARSE_LOCATION]
+    why: App functionality
+    optional: true
+    shared: false
+  - type: Other user-generated content
+    permissions: []
+    why: App functionality   # la descripción y el nivel de cada observación
+    optional: false
+    shared: false
+
+# Se queda en el móvil: no es «recopilado», y no va en el formulario.
+on-device-only:
+  - Photos                   # files/photos: RemoteObservation no lleva la foto

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="#e6edf3" font-family="sans-serif" viewBox="0 0 760 300" role="img" aria-labelledby="t d"><title id="t">La puerta de la release</title><desc id="d">Una etiqueta construye el APK, el AAB y el mapping. La tarea checkFieldRelease mira la firma, el tamaño, el mapping, el perfil y el registro de cambios. Si cumple, escribe la ficha y se sube el artefacto; si no, el job acaba sin artefacto.</desc><style>text{font:14px sans-serif;fill:#e6edf3}.b{fill:#16243d;stroke:#58a6ff;stroke-width:2}.g{fill:#0f2d1a;stroke:#3fb950;stroke-width:2}.f{fill:#2b2110;stroke:#d29922;stroke-width:2}.r{fill:#2d1215;stroke:#f85149;stroke-width:2}.s{font-size:12px;fill:#9aa4af}.h{font-weight:bold}.l{stroke:#9aa4af;stroke-width:2;fill:none}</style><rect width="100%" height="100%" fill="#0d1117" rx="10"/><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#9aa4af"/></marker></defs>
+<rect class="b" x="24" y="30" width="150" height="58" rx="10"/><text x="36" y="55">v1.0.0</text><text x="36" y="75" class="s">la etiqueta</text>
+<path class="l" d="M174 59L206 59" marker-end="url(#a)"/>
+<rect class="b" x="208" y="30" width="220" height="58" rx="10"/><text x="220" y="55">APK · AAB · mapping</text><text x="220" y="75" class="s">construidos y firmados</text>
+<path class="l" d="M428 59L460 59" marker-end="url(#a)"/>
+<rect class="f" x="462" y="30" width="274" height="58" rx="10"/><text x="474" y="55">checkFieldRelease</text><text x="474" y="75" class="s">la puerta</text>
+<text x="24" y="124" class="h">Qué mira</text>
+<rect class="f" x="24" y="136" width="136" height="36" rx="8"/><text x="36" y="159">Firma</text>
+<rect class="f" x="168" y="136" width="136" height="36" rx="8"/><text x="180" y="159">Tamaño</text>
+<rect class="f" x="312" y="136" width="136" height="36" rx="8"/><text x="324" y="159">Mapping</text>
+<rect class="f" x="456" y="136" width="136" height="36" rx="8"/><text x="468" y="159">Perfil</text>
+<rect class="f" x="600" y="136" width="136" height="36" rx="8"/><text x="612" y="159">Cambios</text>
+<rect class="g" x="24" y="196" width="346" height="58" rx="10"/><text x="36" y="221">Cumple: ficha y artefacto</text><text x="36" y="241" class="s">después, una persona decide a cuántos</text>
+<rect class="r" x="390" y="196" width="346" height="58" rx="10"/><text x="402" y="221">No cumple: todos los motivos</text><text x="402" y="241" class="s">el job acaba aquí y no hay nada que descargar</text>
+<text x="24" y="284" class="s">No cuelga de check: en un pull request no hay clave de subida.</text>
+</svg>

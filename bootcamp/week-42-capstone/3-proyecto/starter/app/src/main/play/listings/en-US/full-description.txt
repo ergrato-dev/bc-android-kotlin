@@ -1,0 +1,8 @@
+Bitácora keeps your field observations as you make them: what you saw, how urgent it is and where.
+
+• Offline: everything is stored on the phone and sent when the connection is back.
+• With location and photo, if you want: they are only requested when you use them.
+• Sort by date, filter the urgent ones and see them on the map.
+• In Spanish and English, with dark mode and large text.
+
+Your observations are sent encrypted to your organisation's server. The app has no ads.

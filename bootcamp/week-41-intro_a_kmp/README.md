@@ -125,6 +125,6 @@ Ojo: `./gradlew test` **no** ejecuta los tests de los módulos multiplataforma (
 
 | Anterior | Actual | Siguiente |
 | -------- | ------ | --------- |
-| [Semana 40](../week-40-aab_y_play_console/README.md) | **Semana 41** | Semana 42 (próxima tanda) |
+| [Semana 40](../week-40-aab_y_play_console/README.md) | **Semana 41** | [Semana 42](../week-42-capstone/README.md) |
 
 ← [Volver al inicio del bootcamp](../../README.md)

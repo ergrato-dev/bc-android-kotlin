@@ -1,0 +1,3 @@
+OBS-0412|4,6097;-74,0817|Roya en el lote 3, hojas bajas
+OBS-0413|4,6101;-74,0822|Riego sin presión
+OBS-0414|4,6088;-74,0809|Cerca caída, 2 metros
