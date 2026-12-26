@@ -2,6 +2,12 @@
 
 ⏱️ 4 h 30 min · Capa 18 del [proyecto hilo conductor](../../../docs/proyecto-hilo-conductor.md).
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Qué construyes
 
 Cada observación puede llevar dónde se hizo y una foto. En la pantalla principal, un botón "Ubicar" pide la ubicación (y el permiso, si hace falta), y la siguiente observación que añades la lleva. En la pantalla de la observación, un botón "Foto" abre la app de la cámara, que guarda la foto en un archivo de la Bitácora. Al elegir el nivel, la observación vuelve con su foto. Sin permiso de ubicación, la Bitácora funciona igual. La foto no necesita ningún permiso, y llega aunque Android mate la app mientras el usuario está en la cámara.

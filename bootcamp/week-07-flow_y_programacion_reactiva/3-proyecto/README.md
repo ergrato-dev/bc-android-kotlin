@@ -2,6 +2,12 @@
 
 ⏱️ 4 h · Capa 6 del [proyecto hilo conductor](../../../docs/proyecto-hilo-conductor.md).
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Qué construyes
 
 La Bitácora deja de ser una lista que se consulta y pasa a ser un dato que se **observa**: `LogbookStore` expone un `StateFlow` con las observaciones, un flujo de contadores por nivel y una vista filtrable que se recalcula cuando cambia el almacén, la consulta o el nivel. La sincronización de la semana 6 emite **un evento por fuente en cuanto termina** y, si el colector se va, cancela las fuentes pendientes.

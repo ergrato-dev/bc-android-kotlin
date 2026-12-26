@@ -2,6 +2,12 @@
 
 ⏱️ 4 h 30 min · Capa 20 del [proyecto hilo conductor](../../../docs/proyecto-hilo-conductor.md). Abre la fase 4.
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Qué construyes
 
 La pantalla principal de la Bitácora deja de ser un árbol de vistas. La pinta `BitacoraScreen`, un composable sin estado que recibe lo que tiene que enseñar y avisa de lo que hace el usuario. El estado vive en un solo sitio, el `ObservationDraftViewModel`, que lo guarda en su `SavedStateHandle` y lo publica como un `StateFlow`. La actividad se queda con lo que es de Android: pedir permisos, ubicar, abrir la pantalla de la observación y compartir. Por fuera, la Bitácora hace lo mismo que en la semana 20, en los dos sabores y en los dos idiomas.

@@ -2,6 +2,12 @@
 
 ⏱️ 4 h · Capa 11 del [proyecto hilo conductor](../../../docs/proyecto-hilo-conductor.md).
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Qué construyes
 
 El `build-info.properties` de la semana 9 vuelve, esta vez como un **plugin binario** de tu `build-logic`: `bitacora.build-info`, con su extensión `buildInfo { domain = "..." }`. Todo programa de la Bitácora lo recibe a través de `bitacora.kotlin-application`, la versión vive una sola vez en `gradle.properties`, y `app` arranca diciendo qué es: `Bitácora <dominio> v<versión>`. El plugin tiene sus propios tests unitarios, y `./gradlew test` los ejecuta junto con los del build.

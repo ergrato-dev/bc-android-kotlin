@@ -2,6 +2,12 @@
 
 ⏱️ 5 h · Capa 32 del [proyecto hilo conductor](../../../docs/proyecto-hilo-conductor.md).
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Qué construyes
 
 La Bitácora termina la fase 5 con la misma app y otro build. `:core` y `:data` se parten en cuatro módulos de Kotlin puro: `:core:model` (el dominio), `:core:database` (Room), `:core:network` (Ktor) y `:core:data` (el repositorio, que junta los dos). El mapa sale de la app a `:feature:map`, una biblioteca de Android con sus textos, sus dependencias de Google Maps y sus tests. La app se queda con lo que junta las piezas: la actividad, la navegación, Hilt y WorkManager.

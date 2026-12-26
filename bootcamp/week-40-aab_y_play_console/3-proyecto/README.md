@@ -2,6 +2,12 @@
 
 ⏱️ 5 h · Capa 39 del [proyecto hilo conductor](../../../docs/proyecto-hilo-conductor.md).
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Qué construyes
 
 El workflow de la semana 39 deja un AAB firmado. Esta semana ese AAB sale con su número, con su ficha y con el paso que lo sube a la pista interna de Google Play. **No necesitas cuenta de Google Play**: todo se construye y se comprueba, y el paso de subida queda escrito y apagado.

@@ -2,6 +2,12 @@
 
 ⏱️ 5 h · Capa 38 del [proyecto hilo conductor](../../../docs/proyecto-hilo-conductor.md).
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Qué construyes
 
 Hasta ahora la Bitácora solo se construía en tu máquina. Esta semana cada cambio se construye en GitHub antes de entrar en `main`, la release firmada sale de una etiqueta, los tests del dispositivo se ejecutan cada semana en un emulador del runner y Dependabot propone las versiones nuevas:

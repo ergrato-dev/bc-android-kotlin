@@ -2,6 +2,12 @@
 
 ⏱️ 5 h · Capa 40 del [proyecto hilo conductor](../../../docs/proyecto-hilo-conductor.md).
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Qué construyes
 
 `:core:model` y `:core:network` pasan a ser multiplataforma: un código para la JVM, Android e iOS. La app hace lo mismo que ayer, y el servidor sabe ahora qué plataforma le pregunta. **No necesitas un Mac**: lo de iOS se compila y no se ejecuta.

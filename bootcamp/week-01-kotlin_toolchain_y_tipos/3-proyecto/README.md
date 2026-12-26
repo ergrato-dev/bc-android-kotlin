@@ -2,6 +2,12 @@
 
 ⏱️ 4 h 30 min · Es la capa 0 del [proyecto hilo conductor](../../../docs/proyecto-hilo-conductor.md).
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Qué construyes
 
 El módulo de datos y de informes de una **Bitácora de campo** para tu dominio (te lo asigna el instructor). Todavía no hay pantallas ni base de datos: solo Kotlin puro, bien tipado y probado.

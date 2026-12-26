@@ -2,6 +2,12 @@
 
 ⏱️ 4 h 30 min · Capa 19 del [proyecto hilo conductor](../../../docs/proyecto-hilo-conductor.md). Cierra la fase 3.
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Qué construyes
 
 La Bitácora tiene ahora cuatro formas de construirse, menos una que sobra. La de debug se instala al lado de la publicada. La demo, con la que enseñas la app sin salir al campo, es otra app: se llama "Bitácora demo" y arranca con tres observaciones de ejemplo. Solo se publica la de campo, firmada con tu clave de subida. La clave y sus contraseñas no están en el repositorio, y sin ellas el build sigue funcionando: el release sale sin firmar.

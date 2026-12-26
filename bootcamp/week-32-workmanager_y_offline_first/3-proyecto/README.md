@@ -2,6 +2,12 @@
 
 ⏱️ 5 h · Capa 31 del [proyecto hilo conductor](../../../docs/proyecto-hilo-conductor.md).
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Qué construyes
 
 Hasta la semana 31, «Actualizar» traía las observaciones del equipo y pisaba con ellas las de aquí: lo que se apuntaba en el campo nunca llegaba al servidor, y podía perderse. Esta semana, la Bitácora es offline-first de verdad. Cada cambio (una observación nueva, una editada, una borrada) se guarda al momento en Room y deja una fila en una cola, `pending`. Una sincronización en WorkManager espera a que haya red, baja lo del servidor, decide los conflictos con la regla «gana el último» y sube lo que queda en la cola. Si falla la red, lo vuelve a intentar con espera exponencial; si se cierra la app o se reinicia el móvil, sigue en cola. La pantalla no cambia: el ViewModel no sabe nada de esto.

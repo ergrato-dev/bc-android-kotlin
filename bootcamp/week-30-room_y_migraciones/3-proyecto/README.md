@@ -2,6 +2,12 @@
 
 ⏱️ 4 h 30 min · Capa 29 del [proyecto hilo conductor](../../../docs/proyecto-hilo-conductor.md).
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Qué construyes
 
 Hasta la semana 29, las observaciones vivían en `observations.json`, que se leía entero al abrir y se reescribía entero con cada cambio. Esta semana pasan a una base de datos de Room, que es la fuente de verdad: el ViewModel recoge su `Flow` y le manda cada cambio. La primera vez que se abre la versión nueva, lo que había en el JSON pasa a la tabla y el archivo se borra. La persona no ve nada distinto, y eso es lo que se pide: sus observaciones siguen ahí, y un enlace a la A-2 sigue abriendo la A-2.

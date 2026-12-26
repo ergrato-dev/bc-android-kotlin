@@ -2,6 +2,12 @@
 
 ⏱️ 4 h 30 min · Capa 24 del [proyecto hilo conductor](../../../docs/proyecto-hilo-conductor.md).
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Qué construyes
 
 Hasta la semana 24, una observación equivocada se quedaba en la sesión. Esta semana se borra deslizando su fila hacia la izquierda, o con la acción "Borrar" de TalkBack, y un aviso ofrece deshacerlo durante 10 s. Las filas de debajo suben poco a poco, y la insignia de una observación pasa al color de su nivel nuevo en 300 ms, sin recomponer en cada fotograma. Y se arregla un fallo que destapa borrar: el código de la siguiente observación se repetía.

@@ -2,6 +2,12 @@
 
 ⏱️ 4 h · Capa 14 del [proyecto hilo conductor](../../../docs/proyecto-hilo-conductor.md). Abre la fase 3.
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Qué construyes
 
 La Bitácora deja de ser un programa de consola: `app` es una aplicación Android que se construye, se verifica y se instala. Por dentro casi nada cambia. `core` y `data` siguen siendo Kotlin puro, `build-logic` gana un convention plugin, `bitacora.android-application`, y `bitacora.build-info` aprende a dejar su archivo en los assets de cada variante. La verificación, la caché de configuración y el paralelo de la semana 14 siguen activos, ahora con AGP dentro.

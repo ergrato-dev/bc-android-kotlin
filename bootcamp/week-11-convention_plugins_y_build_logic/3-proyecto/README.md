@@ -2,6 +2,12 @@
 
 ⏱️ 4 h · Capa 10 del [proyecto hilo conductor](../../../docs/proyecto-hilo-conductor.md).
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Qué construyes
 
 Tu Bitácora de tres módulos deja de repetir configuración: un build incluido, **`build-logic`**, con tres **convention plugins** (`bitacora.kotlin-base`, `bitacora.kotlin-library` y `bitacora.kotlin-application`), y cada módulo con una línea que dice qué es y lo que tiene de propio. Es la estructura en la que entrarán, en la fase 3, los convention plugins de Android.

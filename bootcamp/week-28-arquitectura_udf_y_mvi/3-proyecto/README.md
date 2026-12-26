@@ -2,6 +2,12 @@
 
 ⏱️ 4 h 30 min · Capa 27 del [proyecto hilo conductor](../../../docs/proyecto-hilo-conductor.md). Abre la fase 5.
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Qué construyes
 
 Hasta la semana 27, el ViewModel de la Bitácora tenía una función por acción, el estado salía de juntar cuatro flujos del `SavedStateHandle`, y las observaciones se perdían al cerrar la app. Esta semana, la sesión tiene un solo estado, todo lo que pasa entra por `onIntent`, las reglas están en un reducer puro, los avisos salen como efectos, y las observaciones son de un repositorio que las guarda en un archivo. La persona no ve nada distinto, salvo que al abrir la app sus observaciones siguen ahí.

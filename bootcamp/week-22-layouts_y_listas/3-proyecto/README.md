@@ -2,6 +2,12 @@
 
 ⏱️ 4 h 30 min · Capa 21 del [proyecto hilo conductor](../../../docs/proyecto-hilo-conductor.md).
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Qué construyes
 
 En la semana 21, la pantalla principal era una `Column` con todo dentro: con muchas observaciones, "Compartir" acababa fuera de la pantalla y no había forma de llegar a él. Esta semana la pantalla reparte el espacio. Arriba, fijos, el título, el campo, la ubicación con "Ubicar" a su derecha, los tres niveles a partes iguales y el resumen. Abajo, fijo, "Compartir". En medio, la lista de observaciones: un `LazyColumn` que se queda con el alto que sobra, solo compone las filas que se ven y guarda hasta dónde ha bajado el usuario, también tras la muerte del proceso. Cada fila enseña la insignia del nivel, la línea de la observación y, debajo, su ubicación, y se pulsa entera para abrirla.

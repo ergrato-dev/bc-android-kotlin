@@ -2,6 +2,12 @@
 
 ⏱️ 4 h 30 min · Capa 17 del [proyecto hilo conductor](../../../docs/proyecto-hilo-conductor.md).
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Qué construyes
 
 La Bitácora pasa a tener dos pantallas. Debajo del resumen, cada observación es un botón (`A-1 · Alta · riego del sector 3`). Al pulsarlo se abre la pantalla de la observación, donde se cambia su nivel, y el cambio vuelve a la principal con Activity Result: la lista y el resumen se actualizan. Si el usuario vuelve atrás, no cambia nada. Si Android mata la app mientras el usuario edita, el cambio llega igual. Y un botón comparte el resumen con cualquier app, a través del selector de Android.

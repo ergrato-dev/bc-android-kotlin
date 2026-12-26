@@ -2,6 +2,12 @@
 
 ⏱️ 4 h 30 min · Capa 26 del [proyecto hilo conductor](../../../docs/proyecto-hilo-conductor.md). Cierra la fase 4.
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Qué construyes
 
 Hasta la semana 26, la Bitácora era una columna. En una tableta o un plegable abierto, la sesión ocupaba todo el ancho, y abrir una observación la tapaba. Y las coordenadas eran dos números. Esta semana, con 840 dp o más, la sesión queda a la izquierda y lo abierto a la derecha; en un móvil, todo sigue como estaba. Y hay un mapa con las observaciones que tienen ubicación, que se abre como una observación más.

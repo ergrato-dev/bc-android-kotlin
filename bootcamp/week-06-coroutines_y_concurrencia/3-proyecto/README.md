@@ -2,6 +2,12 @@
 
 ⏱️ 4 h · Capa 5 del [proyecto hilo conductor](../../../docs/proyecto-hilo-conductor.md).
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Qué construyes
 
 La Bitácora recibe datos de varias **fuentes remotas** (simuladas) que tardan distinto y a veces fallan. `sync` las pide a la vez, con un máximo de peticiones paralelas y un tiempo límite por fuente; lo recibido pasa por `parseLine`, y el informe final dice qué entró, qué se descartó, qué fuente falló y por qué.

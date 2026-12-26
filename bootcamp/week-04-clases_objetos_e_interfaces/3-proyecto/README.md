@@ -2,6 +2,12 @@
 
 ⏱️ 4 h · Capa 3 del [proyecto hilo conductor](../../../docs/proyecto-hilo-conductor.md).
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Qué construyes
 
 La **Bitácora como objeto**. `Observation` deja de validarse con una función aparte: se valida **ella misma** al crearse. `Logbook` guarda las observaciones, no deja que nadie las toque por fuera, cuenta por nivel y escribe su informe.

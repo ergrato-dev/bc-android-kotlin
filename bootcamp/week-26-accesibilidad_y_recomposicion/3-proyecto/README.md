@@ -2,6 +2,12 @@
 
 ⏱️ 4 h 30 min · Capa 25 del [proyecto hilo conductor](../../../docs/proyecto-hilo-conductor.md).
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Qué construyes
 
 Hasta la semana 25, TalkBack leía cada fila de la Bitácora empezando por la letra de la insignia ("A, A-1 · Alta..."), no había encabezados para saltar, el resumen cambiaba sin avisar y en el detalle nada decía qué nivel tenía la observación. Y, después de borrar o añadir una, cada tecla del borrador recomponía todas las filas que se ven. Esta semana la Bitácora se lee bien y deja de recomponer lo que no ha cambiado, y las dos cosas quedan probadas.

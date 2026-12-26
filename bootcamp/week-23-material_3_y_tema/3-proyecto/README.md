@@ -2,6 +2,12 @@
 
 ⏱️ 4 h 30 min · Capa 22 del [proyecto hilo conductor](../../../docs/proyecto-hilo-conductor.md).
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Qué construyes
 
 Hasta la semana 22, la Bitácora pintaba con el morado de ejemplo de Material, encima de una barra de acción de la plataforma que repetía el título, y de noche seguía siendo blanca. Esta semana tiene tema: los colores de tu marca (o los del fondo de pantalla, desde Android 12), claros u oscuros como el sistema, también en la ventana que se ve antes de que Compose pinte. Los niveles tienen su color de día y de noche, que no cambia con el fondo de pantalla. El texto tiene su papel en la escala de tipos. Y el formulario avisa antes de guardar: con una descripción vacía, los niveles no se pueden pulsar; con una de más de 80 caracteres, el campo marca el error y enseña la cuenta.

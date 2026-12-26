@@ -2,6 +2,12 @@
 
 ⏱️ 4 h · Capa 15 del [proyecto hilo conductor](../../../docs/proyecto-hilo-conductor.md).
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Qué construyes
 
 La primera pantalla de verdad de la Bitácora: un campo para la descripción, un botón por nivel (`LOW`, `MEDIUM`, `HIGH`) y un resumen de lo anotado en la sesión. El borrador y las observaciones aguantan el giro del móvil y la muerte del proceso. Las observaciones se guardan con el JSON de `data`, que ya tienes desde la fase 1. Los tests de la app se ejecutan en la JVM con Robolectric, configurado una vez en `bitacora.android-application`. Su `android-all` pasa por Gradle y por la verificación, como cualquier otra dependencia.

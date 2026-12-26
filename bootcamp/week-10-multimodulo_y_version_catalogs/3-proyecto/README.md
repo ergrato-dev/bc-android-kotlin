@@ -2,6 +2,12 @@
 
 ⏱️ 4 h · Capa 9 del [proyecto hilo conductor](../../../docs/proyecto-hilo-conductor.md).
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Qué construyes
 
 Tu Bitácora, que era un solo proyecto, pasa a ser un build de **tres módulos** con un **catálogo de versiones** y los **repositorios centralizados**: `core` (el modelo, las reglas y los informes), `data` (el archivo JSON versionado de la semana 8) y `app` (el programa). Y aprendes a **probar el propio build**.

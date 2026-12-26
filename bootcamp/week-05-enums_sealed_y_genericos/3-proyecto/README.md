@@ -2,6 +2,12 @@
 
 ⏱️ 4 h · Capa 4 del [proyecto hilo conductor](../../../docs/proyecto-hilo-conductor.md).
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Qué construyes
 
 La Bitácora sin `String`s sueltos. `Level` es un `enum`, `Code` es una `value class`, y leer líneas devuelve un `ParseResult` que dice **por qué** se descarta cada una. Al terminar, el usuario puede corregir sus datos en lugar de adivinar.

@@ -2,6 +2,12 @@
 
 ⏱️ 4 h · Capa 12 del [proyecto hilo conductor](../../../docs/proyecto-hilo-conductor.md).
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Qué construyes
 
 La Bitácora deja de repetir trabajo. Con la caché de build activada, un `clean` no obliga a recompilar, una segunda copia del repositorio aprovecha lo que compiló la primera y, con la caché remota, tu máquina descarga lo que construyó el CI. Además arreglas un fallo que ya tenías: los tests del raíz no se volvían a ejecutar cuando cambiaba el código de los módulos.

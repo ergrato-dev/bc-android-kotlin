@@ -2,6 +2,12 @@
 
 ⏱️ 4 h 30 min · Capa 30 del [proyecto hilo conductor](../../../docs/proyecto-hilo-conductor.md).
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Qué construyes
 
 Hasta la semana 30, la Bitácora solo sabía lo que se apuntaba en el móvil. Esta semana, «Actualizar» pide al servidor del equipo sus observaciones (`GET observations`) y las guarda en Room: las del servidor pisan a las de aquí con el mismo código, y las que solo están aquí se quedan. La pantalla las ve llegar por el `Flow` de siempre. Mientras se espera, el botón se desactiva; al terminar, un aviso dice cuántas han llegado, o qué ha fallado con palabras de la app: sin conexión, el servidor tarda demasiado, el servidor ha fallado, o ha mandado algo que no se entiende. Cada flavor habla con su servidor.

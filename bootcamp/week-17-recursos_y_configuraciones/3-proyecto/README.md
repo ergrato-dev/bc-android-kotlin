@@ -2,6 +2,12 @@
 
 ⏱️ 4 h 30 min · Capa 16 del [proyecto hilo conductor](../../../docs/proyecto-hilo-conductor.md).
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Qué construyes
 
 La pantalla de la semana 16 sin un solo texto en Kotlin. El título, la pista del campo, los botones de nivel y el resumen salen de los recursos: en el idioma de tu dominio por defecto, y traducidos a un segundo idioma. El resumen dice cuántas observaciones hay con el plural correcto (`1 observación · Baja: 0 · Media: 0 · Alta: 1`). La app tiene su icono adaptativo con versión monocroma, declara sus idiomas para que el usuario pueda elegir el de la app en los ajustes de Android 13 o superior, y el APK solo lleva esos idiomas.

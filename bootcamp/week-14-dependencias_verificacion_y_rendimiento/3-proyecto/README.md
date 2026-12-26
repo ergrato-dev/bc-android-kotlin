@@ -2,6 +2,12 @@
 
 ⏱️ 4 h · Capa 13 del [proyecto hilo conductor](../../../docs/proyecto-hilo-conductor.md). Cierra la fase 2.
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Qué construyes
 
 El build de la Bitácora, terminado para la fase 2. Verifica cada artefacto que usa, también los plugins de `build-logic`. Reutiliza la configuración entre ejecuciones y construye los módulos en paralelo. Y tienes medido, con números, qué ha ganado. Es el build sobre el que llegará Android en la semana 15.

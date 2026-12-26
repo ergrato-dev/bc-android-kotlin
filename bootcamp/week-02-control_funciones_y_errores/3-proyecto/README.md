@@ -2,6 +2,12 @@
 
 ⏱️ 4 h · Capa 1 del [proyecto hilo conductor](../../../docs/proyecto-hilo-conductor.md).
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Qué construyes
 
 Sobre el `core` de la semana 1, añades las **reglas del dominio**: cada observación recibe un nivel (`LOW`, `MEDIUM`, `HIGH`), los datos se validan al entrar, y el programa lee líneas de texto que pueden venir mal formadas sin romperse.

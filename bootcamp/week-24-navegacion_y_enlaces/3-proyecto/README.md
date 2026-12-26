@@ -2,6 +2,12 @@
 
 ⏱️ 4 h 30 min · Capa 23 del [proyecto hilo conductor](../../../docs/proyecto-hilo-conductor.md).
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Qué construyes
 
 Desde la semana 18, la observación se abría en `ObservationActivity`, una actividad de Views, con la observación en los extras del `Intent` y el nivel elegido de vuelta con `setResult`. Esta semana la Bitácora es una sola actividad: la observación pasa a Compose como un destino de Navigation 3, con su foto y su nivel, y el resultado se guarda en el `ViewModel` en vez de viajar. El back stack sobrevive a la muerte del proceso, también con la foto recién hecha. Y un enlace `bitacora://observation/A-2` abre la Bitácora en esa observación, con la sesión debajo, si el código existe.

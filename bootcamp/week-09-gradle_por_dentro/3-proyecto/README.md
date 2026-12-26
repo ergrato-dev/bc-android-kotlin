@@ -2,6 +2,12 @@
 
 ⏱️ 4 h · Capa 8 del [proyecto hilo conductor](../../../docs/proyecto-hilo-conductor.md).
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Qué construyes
 
 Tu Bitácora deja de compilarse "como sea" y pasa a tener un **build con identidad**: una versión y un dominio que viven en `gradle.properties`, una tarea propia que los escribe en un `build-info.properties` que el programa lee al arrancar, y una tarea `dist` que empaqueta el resultado. Todo cacheable, reproducible y compatible con la caché de configuración.
